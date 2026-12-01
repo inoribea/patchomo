@@ -1,5 +1,5 @@
 # WF
-# Generated: 2026-11-30T07:02:45.747785
+# Generated: 2026-12-01T15:01:28.925331
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
