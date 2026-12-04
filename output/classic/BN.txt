@@ -1,5 +1,5 @@
 # BN
-# Generated: 2026-12-01T15:01:28.017584
+# Generated: 2026-12-04T00:21:47.078800
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

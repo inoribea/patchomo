@@ -1,5 +1,5 @@
 # UA
-# Generated: 2026-12-01T15:01:28.904811
+# Generated: 2026-12-04T00:21:47.162335
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

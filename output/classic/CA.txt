@@ -1,5 +1,5 @@
 # CA
-# Generated: 2026-12-01T15:01:28.609755
+# Generated: 2026-12-04T00:21:47.085172
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

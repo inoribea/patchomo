@@ -1,5 +1,5 @@
 # DJ
-# Generated: 2026-12-01T15:01:28.812066
+# Generated: 2026-12-04T00:21:47.095587
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

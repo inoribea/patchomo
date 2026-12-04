@@ -1,5 +1,5 @@
 # LC
-# Generated: 2026-12-01T15:01:28.864701
+# Generated: 2026-12-04T00:21:47.125383
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

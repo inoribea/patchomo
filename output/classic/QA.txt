@@ -1,5 +1,5 @@
 # QA
-# Generated: 2026-12-01T15:01:28.885551
+# Generated: 2026-12-04T00:21:47.144615
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
