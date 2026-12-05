@@ -1,5 +1,5 @@
 # KW
-# Generated: 2026-12-04T00:21:47.123954
+# Generated: 2026-12-05T06:45:25.893124
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

@@ -1,5 +1,5 @@
 # UY
-# Generated: 2026-12-04T00:21:47.187554
+# Generated: 2026-12-05T06:45:25.959718
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

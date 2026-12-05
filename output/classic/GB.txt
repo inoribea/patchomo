@@ -1,5 +1,5 @@
 # GB
-# Generated: 2026-12-04T00:21:47.104729
+# Generated: 2026-12-05T06:45:25.874348
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

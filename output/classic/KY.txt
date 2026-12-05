@@ -1,5 +1,5 @@
 # KY
-# Generated: 2026-12-04T00:21:47.124229
+# Generated: 2026-12-05T06:45:25.893411
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

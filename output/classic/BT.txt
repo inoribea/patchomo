@@ -1,5 +1,5 @@
 # BT
-# Generated: 2026-12-04T00:21:47.082727
+# Generated: 2026-12-05T06:45:24.492179
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
