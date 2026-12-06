@@ -1,5 +1,5 @@
 # AZ
-# Generated: 2026-12-05T06:45:23.147944
+# Generated: 2026-12-06T06:32:18.197445
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
