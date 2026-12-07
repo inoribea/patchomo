@@ -1,5 +1,5 @@
 # MQ
-# Generated: 2026-12-06T06:32:18.264741
+# Generated: 2026-12-07T07:01:38.085730
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
