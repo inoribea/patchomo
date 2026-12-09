@@ -1,5 +1,5 @@
 # KI
-# Generated: 2026-12-07T07:01:38.080299
+# Generated: 2026-12-09T10:22:38.871958
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
