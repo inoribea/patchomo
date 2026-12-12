@@ -1,5 +1,5 @@
 # GQ
-# Generated: 2026-12-11T14:12:56.329867
+# Generated: 2026-12-12T14:07:28.326663
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

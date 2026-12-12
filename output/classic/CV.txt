@@ -1,5 +1,5 @@
 # CV
-# Generated: 2026-12-11T14:12:56.308840
+# Generated: 2026-12-12T14:07:28.317544
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

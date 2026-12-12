@@ -1,5 +1,5 @@
 # CK
-# Generated: 2026-12-11T14:12:56.303908
+# Generated: 2026-12-12T14:07:28.313670
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
