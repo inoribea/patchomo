@@ -1,5 +1,5 @@
 # KH
-# Generated: 2026-12-12T14:07:28.337912
+# Generated: 2026-12-13T12:22:39.082051
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

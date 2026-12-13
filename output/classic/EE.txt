@@ -1,5 +1,5 @@
 # EE
-# Generated: 2026-12-12T14:07:28.321059
+# Generated: 2026-12-13T12:22:39.048335
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
