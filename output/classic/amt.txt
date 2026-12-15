@@ -1,5 +1,5 @@
 # amt
-# Generated: 2026-12-14T13:07:35.127514
+# Generated: 2026-12-15T18:56:54.164774
 # Source: netpatch/groups_for_netpatch_firewall
 
 # Domains
