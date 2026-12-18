@@ -1,5 +1,5 @@
 # AD
-# Generated: 2026-12-16T11:23:52.044538
+# Generated: 2026-12-18T04:35:17.950307
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

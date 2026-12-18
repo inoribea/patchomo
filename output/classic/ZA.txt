@@ -1,5 +1,5 @@
 # ZA
-# Generated: 2026-12-16T11:23:52.167875
+# Generated: 2026-12-18T04:35:18.587651
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
