@@ -1,5 +1,5 @@
 # BO
-# Generated: 2026-12-22T05:59:26.989533
+# Generated: 2026-12-23T05:19:58.501882
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
