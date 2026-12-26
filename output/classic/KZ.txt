@@ -1,5 +1,5 @@
 # KZ
-# Generated: 2026-12-25T05:09:01.507392
+# Generated: 2026-12-26T05:06:48.741033
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
