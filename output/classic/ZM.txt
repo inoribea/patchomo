@@ -1,5 +1,5 @@
 # ZM
-# Generated: 2026-12-26T05:06:48.852570
+# Generated: 2026-12-27T04:55:58.158353
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
