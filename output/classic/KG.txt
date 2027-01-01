@@ -1,5 +1,5 @@
 # KG
-# Generated: 2026-12-31T05:35:10.456055
+# Generated: 2027-01-01T05:55:59.071552
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs

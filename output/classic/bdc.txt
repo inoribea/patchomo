@@ -1,5 +1,5 @@
 # bdc
-# Generated: 2026-12-31T05:34:37.469579
+# Generated: 2027-01-01T05:55:26.589967
 # Source: netpatch/groups_for_netpatch_firewall
 
 # Domains

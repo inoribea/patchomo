@@ -1,5 +1,5 @@
 # IQ
-# Generated: 2026-12-31T05:35:10.449883
+# Generated: 2027-01-01T05:55:59.065892
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
