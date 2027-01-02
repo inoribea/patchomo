@@ -1,5 +1,5 @@
 # CZ
-# Generated: 2027-01-01T05:55:59.034585
+# Generated: 2027-01-02T05:24:21.079893
 # Source: netpatch/groups_for_netpatch_firewall
 
 # IP CIDRs
